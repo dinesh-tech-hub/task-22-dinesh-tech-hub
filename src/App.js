@@ -110,15 +110,53 @@
 //==========================
 //5th program
 
-import React from 'react';
-import Focus from './Components/Five';
+// import React from 'react';
+// import Focus from './Components/Five';
+
+// function App() {
+//   return(
+//     <>
+//     <Focus />
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+
+
+//==========================/
+//Module 2
+//===========================
+
+
+//1st program
+
+import React, { useState } from "react";
+
+import dataContext from './Module2/One/ThemeContext'
+import Nav from './Module2/One/Navbar';
+import Home from './Module2/One/Home';
+import Footer from './Module2/One/Footer';
 
 function App() {
-  return(
-    <>
-    <Focus />
-    </>
-  )
+
+    const [themedata, setThemedata] = useState("light");
+
+    return (
+
+        <dataContext.Provider value={{ themedata, setThemedata}}>
+
+            <Nav />
+
+            <Home />
+            <Footer />
+
+        </dataContext.Provider>
+
+    );
 }
 
-export default App
+export default App;
