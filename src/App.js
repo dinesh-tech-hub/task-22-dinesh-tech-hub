@@ -29,14 +29,28 @@
 
 
 
+// import React from 'react';
+// import Student from './Components/One'
+
+// function App() {
+//   return(
+//     <>
+//     <Student name="Ram" department="Artificial Intelligence" cgpa={9.8} />
+//     <Student name="Lakshman" department="Computer Science" cgpa={9.5} />
+//     </>
+//   )
+// }
+
+// export default App
+
+
 import React from 'react';
-import Student from './Components/One'
+import Employee from './Components/Two'
 
 function App() {
-  return(
+  return (
     <>
-    <Student name="Ram" department="Artificial Intelligence" cgpa={9.8} />
-    <Student name="Lakshman" department="Computer Science" cgpa={9.5} />
+    <Employee />
     </>
   )
 }
