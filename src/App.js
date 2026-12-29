@@ -50,13 +50,35 @@
 //2nd program
 
 
+// import React from 'react';
+// import Employee from './Components/Two'
+
+// function App() {
+//   return (
+//     <>
+//     <Employee />
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+
+
+
+//===================================
+//3rd program 
+
+
 import React from 'react';
-import Employee from './Components/Two'
+import Course from './Components/Three';
 
 function App() {
-  return (
+  return(
     <>
-    <Employee />
+    <Course />
     </>
   )
 }
