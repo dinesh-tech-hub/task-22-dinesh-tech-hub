@@ -91,13 +91,32 @@
 //===========================
 //4th Program
 
+// import React from 'react';
+// import Counter from './Components/Four';
+
+// function App() {
+//   return(
+//     <>
+//     <Counter />
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+
+//==========================
+//5th program
+
 import React from 'react';
-import Counter from './Components/Four';
+import Focus from './Components/Five';
 
 function App() {
   return(
     <>
-    <Counter />
+    <Focus />
     </>
   )
 }
